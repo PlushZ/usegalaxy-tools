@@ -6,6 +6,7 @@ tools:
 - name: bcftools_consensus
   owner: iuc
   revisions:
+  - 1df5daae11ed
   - 8aa352093d73
   - 9a260f6fab93
   - d6dc477167f8
@@ -23,6 +24,7 @@ tools:
   owner: iuc
   revisions:
   - '365325116147'
+  - 63f55d6d027d
   - dd72ff87cfd0
   - f203ea355bc8
   tool_panel_section_id: vcf_bcf
@@ -63,6 +65,7 @@ tools:
   owner: iuc
   revisions:
   - 01d6b7d6365e
+  - 55b81de8596e
   - 61dfbc82ffc8
   - ccb83bf54de0
   tool_panel_section_id: vcf_bcf
@@ -135,6 +138,7 @@ tools:
   owner: iuc
   revisions:
   - 591cc8518033
+  - 89a5368babd2
   - b17394940c7a
   - fcf941c241cc
   tool_panel_section_id: vcf_bcf
@@ -174,6 +178,7 @@ tools:
 - name: bcftools_roh
   owner: iuc
   revisions:
+  - 6b8dc8b2e22f
   - acfd6984d130
   - b76adb2f1c51
   - fa65af07ce7d
@@ -217,6 +222,7 @@ tools:
   - 06eaadeffb7d
   - 2c372041ed8c
   - 403553ae19f6
+  - 56b2ff2b3eb0
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_plugin_dosage
@@ -309,6 +315,7 @@ tools:
   owner: devteam
   revisions:
   - 11f62f071125
+  - 5f945f9e1207
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: vcfflatten
@@ -327,6 +334,7 @@ tools:
   owner: devteam
   revisions:
   - a60ae8af21a1
+  - fb57e663bc4a
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: vcfhethom
@@ -345,11 +353,13 @@ tools:
   owner: devteam
   revisions:
   - 17096387c0e6
+  - e87a701d9452
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: vcfrandomsample
   owner: devteam
   revisions:
+  - 14cf0e143a0b
   - 6257ee3b50d3
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
